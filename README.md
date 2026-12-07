@@ -6,7 +6,7 @@
 
 **Nzapay 是一个提供虚拟信用卡、USD 美元账户及数字支付服务的平台，帮助用户更加灵活地管理海外消费与业务支出。**
 
-👉 **[立即注册 Nzapay 虚拟信用卡](https://www.nzapay.com/start?partner_code=104780094910139317379)**
+👉 **[立即注册 Nzapay 虚拟信用卡](https://www.nzapay.com/start?partner_code=236864353413278001)**
 
 ---
 
@@ -83,7 +83,7 @@ Nzapay 可作为以下业务场景的备选支付工具：
 
 整个操作流程可参考以下步骤：
 
-1. **注册账户**：访问 [Nzapay 官方注册页面](https://www.nzapay.com/start?partner_code=104780094910139317379)。
+1. **注册账户**：访问 [Nzapay 官方注册页面](https://www.nzapay.com/start?partner_code=236864353413278001)。
 2. **账户充值**：根据平台支持的充值方式完成资金充值。
 3. **申请虚拟卡**：选择适合自身消费需求的卡片。
 4. **获取卡片信息**：查看卡号、有效期及 CVV。
@@ -105,7 +105,7 @@ Nzapay 可作为以下业务场景的备选支付工具：
 
 Nzapay —— 虚拟信用卡 · USD 账户 · 海外数字支付。
 
-👉 **[立即注册 Nzapay，探索更多海外支付方式](https://www.nzapay.com/start?partner_code=104780094910139317379)**
+👉 **[立即注册 Nzapay，探索更多海外支付方式](https://www.nzapay.com/start?partner_code=236864353413278001)**
 
 🌐 官方网站：https://www.nzapay.com/
 
